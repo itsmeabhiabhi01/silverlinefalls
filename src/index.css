@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --color-forest: #183D2B;
+  --color-deep: #244B35;
+  --color-sage: #A8B89A;
+  --color-cream: #F6F3EA;
+  --color-beige: #D8C9AD;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F6F3EA;
+    color: #183D2B;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #F6F3EA;
+}
+::-webkit-scrollbar-thumb {
+  background: #244B35;
+  border-radius: 9999px;
+}
+
