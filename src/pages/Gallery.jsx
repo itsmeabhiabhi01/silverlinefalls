@@ -15,14 +15,14 @@ export default function Gallery() {
       : GALLERY_ITEMS.filter((i) => i.category === cat);
 
   return (
-    <div className="pt-28 md:pt-36 pb-24">
-      <div className="max-w-7xl mx-auto px-5 md:px-10">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+    <div className="pt-24 sm:pt-28 md:pt-36 pb-16 sm:pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-5 md:px-10">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 sm:mb-12">
           <div>
             <p className="text-xs tracking-[0.26em] uppercase text-[#244B35] font-semibold">
               Gallery
             </p>
-            <h1 className="font-serif text-5xl md:text-6xl font-medium text-[#183D2B] mt-2">
+            <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl font-medium text-[#183D2B] mt-2">
               Silverline Falls in Focus
             </h1>
           </div>
@@ -56,14 +56,14 @@ export default function Gallery() {
                 alt={item.title}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#183D2B]/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-between p-5 text-[#F6F3EA]">
+              <div className="absolute inset-0 bg-gradient-to-t from-[#183D2B]/80 via-transparent to-transparent opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity flex items-end justify-between p-4 sm:p-5 text-[#F6F3EA]">
                 <div>
                   <p className="text-[10px] tracking-[0.2em] uppercase text-[#D8C9AD]">
                     {item.category}
                   </p>
-                  <p className="font-serif text-xl">{item.title}</p>
+                  <p className="font-serif text-lg sm:text-xl">{item.title}</p>
                 </div>
-                <Maximize2 className="w-4 h-4" />
+                <Maximize2 className="w-4 h-4 shrink-0" />
               </div>
             </div>
           ))}

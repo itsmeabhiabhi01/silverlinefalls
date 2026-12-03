@@ -4,16 +4,16 @@ import BookingSection from "../components/BookingSection";
 
 export default function Contact() {
   return (
-    <div className="pt-28 md:pt-36">
-      <section className="max-w-7xl mx-auto px-5 md:px-10 pb-8">
-        <div className="max-w-3xl space-y-4 mb-12">
+    <div className="pt-24 sm:pt-28 md:pt-36">
+      <section className="max-w-7xl mx-auto px-4 sm:px-5 md:px-10 pb-8">
+        <div className="max-w-3xl space-y-4 mb-10 sm:mb-12">
           <p className="text-xs tracking-[0.26em] uppercase text-[#244B35] font-semibold">
             Contact
           </p>
-          <h1 className="font-serif text-5xl md:text-6xl font-medium text-[#183D2B]">
+          <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl font-medium text-[#183D2B]">
             Connect With Silverline Falls
           </h1>
-          <p className="text-base text-[#244B35]/90 leading-relaxed">
+          <p className="text-sm sm:text-base text-[#244B35]/90 leading-relaxed">
             Message us directly on WhatsApp to book your Tent Stay, Mudhouse,
             or Stonehouse, or get directions to Poondi.
           </p>

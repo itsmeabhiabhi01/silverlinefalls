@@ -4,10 +4,10 @@ import { PROPERTY, buildWhatsAppUrl } from "../data/propertyData";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#183D2B] text-[#F6F3EA] pt-16 pb-24 md:pb-12">
-      <div className="max-w-7xl mx-auto px-5 md:px-10">
+    <footer className="bg-[#183D2B] text-[#F6F3EA] pt-12 sm:pt-16 pb-24 md:pb-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-5 md:px-10">
         {/* Top Banner */}
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-12 border-b border-[#A8B89A]/20">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-10 sm:pb-12 border-b border-[#A8B89A]/20">
           <div>
             <p className="text-xs tracking-[0.24em] uppercase text-[#A8B89A]">
               {PROPERTY.location}
@@ -82,7 +82,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Copyright */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#A8B89A]">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#A8B89A] text-center sm:text-left">
           <p>© {new Date().getFullYear()} {PROPERTY.name}. Poondi, Kodaikanal.</p>
           <p>Direct WhatsApp booking · {PROPERTY.displayPhone}</p>
         </div>

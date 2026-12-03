@@ -3,14 +3,14 @@ import { ACCOMMODATIONS, PROPERTY, buildWhatsAppUrl } from "../data/propertyData
 
 export default function BookingSection() {
   return (
-    <section id="booking" className="py-24 md:py-32 bg-[#F6F3EA]">
-      <div className="max-w-5xl mx-auto px-5 md:px-10">
-        <div className="bg-white rounded-2xl border border-[#D8C9AD] shadow-xl p-8 md:p-14 text-center space-y-8">
+    <section id="booking" className="py-16 sm:py-20 md:py-32 bg-[#F6F3EA]">
+      <div className="max-w-5xl mx-auto px-4 sm:px-5 md:px-10">
+        <div className="bg-white rounded-2xl border border-[#D8C9AD] shadow-xl p-6 sm:p-8 md:p-14 text-center space-y-6 sm:space-y-8">
           <div className="max-w-2xl mx-auto space-y-3">
             <p className="text-xs tracking-[0.26em] uppercase text-[#244B35] font-semibold">
               Direct WhatsApp Booking
             </p>
-            <h2 className="font-serif text-4xl md:text-5xl text-[#183D2B]">
+            <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-[#183D2B]">
               Book Your Ecofarmstay Now
             </h2>
             <p className="text-sm md:text-base text-[#244B35]/85 leading-relaxed">
@@ -22,14 +22,14 @@ export default function BookingSection() {
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-3">
+          <div className="grid grid-cols-1 sm:flex sm:flex-wrap items-center justify-center gap-2.5 sm:gap-3">
             {ACCOMMODATIONS.map((stay) => (
               <a
                 key={stay.id}
                 href={buildWhatsAppUrl({ accommodation: stay.name })}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#F6F3EA] hover:bg-[#183D2B] text-[#183D2B] hover:text-[#F6F3EA] border border-[#D8C9AD] px-5 py-3 rounded-lg text-xs font-semibold tracking-[0.14em] uppercase transition-colors"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#F6F3EA] hover:bg-[#183D2B] text-[#183D2B] hover:text-[#F6F3EA] border border-[#D8C9AD] px-5 py-3 rounded-lg text-xs font-semibold tracking-[0.14em] uppercase transition-colors"
               >
                 <MessageCircle className="w-3.5 h-3.5" />
                 Book {stay.name}
@@ -37,12 +37,12 @@ export default function BookingSection() {
             ))}
           </div>
 
-          <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
             <a
               href={buildWhatsAppUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#183D2B] text-[#F6F3EA] px-9 py-4 rounded-lg text-xs font-semibold tracking-[0.14em] uppercase hover:bg-[#244B35] transition-colors shadow-lg"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#183D2B] text-[#F6F3EA] px-5 sm:px-9 py-4 rounded-lg text-xs font-semibold tracking-[0.12em] sm:tracking-[0.14em] uppercase hover:bg-[#244B35] transition-colors shadow-lg"
             >
               <MessageCircle className="w-4 h-4" />
               Chat on WhatsApp · {PROPERTY.displayPhone}

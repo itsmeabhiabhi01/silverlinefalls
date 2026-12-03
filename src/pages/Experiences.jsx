@@ -4,16 +4,16 @@ import BookingSection from "../components/BookingSection";
 
 export default function Experiences() {
   return (
-    <div className="pt-28 md:pt-36">
-      <section className="max-w-7xl mx-auto px-5 md:px-10 pb-16">
-        <div className="max-w-3xl space-y-4 mb-14">
+    <div className="pt-24 sm:pt-28 md:pt-36">
+      <section className="max-w-7xl mx-auto px-4 sm:px-5 md:px-10 pb-12 sm:pb-16">
+        <div className="max-w-3xl space-y-4 mb-10 sm:mb-14">
           <p className="text-xs tracking-[0.26em] uppercase text-[#244B35] font-semibold">
             Experiences
           </p>
-          <h1 className="font-serif text-5xl md:text-6xl font-medium text-[#183D2B]">
+          <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl font-medium text-[#183D2B]">
             Misty Mornings & Ridge Trails
           </h1>
-          <p className="text-base text-[#244B35]/90 leading-relaxed">
+          <p className="text-sm sm:text-base text-[#244B35]/90 leading-relaxed">
             Discover slow nature walks, sunrise tea on the veranda, and serene
             family moments across Poondi&apos;s green hills.
           </p>
@@ -47,7 +47,7 @@ export default function Experiences() {
           ))}
         </div>
 
-        <div className="mt-12 text-center">
+        <div className="mt-10 sm:mt-12 text-center">
           <a
             href={buildWhatsAppUrl({
               customText:
@@ -55,7 +55,7 @@ export default function Experiences() {
             })}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-[#183D2B] text-[#F6F3EA] px-7 py-4 rounded-lg text-xs font-semibold tracking-[0.14em] uppercase hover:bg-[#244B35] transition-colors"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#183D2B] text-[#F6F3EA] px-7 py-4 rounded-lg text-xs font-semibold tracking-[0.14em] uppercase hover:bg-[#244B35] transition-colors"
           >
             <MessageCircle className="w-4 h-4" />
             Plan Experiences via WhatsApp

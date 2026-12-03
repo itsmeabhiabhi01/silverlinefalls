@@ -19,7 +19,7 @@ export default function WhatsAppFloating() {
         </span>
       </a>
 
-      <div className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#183D2B] border-t border-[#A8B89A]/25 px-4 py-3">
+      <div className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#183D2B]/95 backdrop-blur-md border-t border-[#A8B89A]/25 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
         <a
           href={url}
           target="_blank"

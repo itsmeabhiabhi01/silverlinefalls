@@ -42,11 +42,11 @@ export default function Navbar() {
             : "bg-gradient-to-b from-[#183D2B]/70 to-transparent py-5 text-white"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-5 md:px-10 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 sm:px-5 md:px-10 flex items-center justify-between gap-2">
           {/* Left Architectural Wordmark */}
-          <Link to="/" className="flex items-center gap-3 group">
+          <Link to="/" className="flex items-center gap-2.5 sm:gap-3 group min-w-0">
             <div
-              className={`w-9 h-9 rounded-lg flex items-center justify-center font-serif text-lg font-bold border transition-colors ${
+              className={`w-9 h-9 shrink-0 rounded-lg flex items-center justify-center font-serif text-lg font-bold border transition-colors ${
                 solid
                   ? "bg-[#183D2B] text-[#F6F3EA] border-[#183D2B]"
                   : "bg-white/15 text-white border-white/30 backdrop-blur-sm"
@@ -54,12 +54,12 @@ export default function Navbar() {
             >
               S
             </div>
-            <div>
-              <span className="font-serif text-xl md:text-2xl font-semibold tracking-tight block leading-none">
+            <div className="min-w-0">
+              <span className="font-serif text-lg sm:text-xl md:text-2xl font-semibold tracking-tight block leading-none truncate">
                 {PROPERTY.name}
               </span>
               <span
-                className={`text-[10px] tracking-[0.24em] uppercase block mt-0.5 ${
+                className={`text-[9px] sm:text-[10px] tracking-[0.18em] sm:tracking-[0.24em] uppercase block mt-0.5 truncate ${
                   solid ? "text-[#244B35]" : "text-[#D8C9AD]"
                 }`}
               >
@@ -106,7 +106,7 @@ export default function Navbar() {
               type="button"
               aria-label="Open Navigation Drawer"
               onClick={() => setDrawerOpen(true)}
-              className={`inline-flex items-center gap-2 px-3.5 py-2.5 rounded-lg border text-xs tracking-[0.14em] uppercase font-medium cursor-pointer transition-colors ${
+              className={`inline-flex items-center justify-center gap-2 min-h-[44px] min-w-[44px] px-3 sm:px-3.5 py-2.5 rounded-lg border text-xs tracking-[0.14em] uppercase font-medium cursor-pointer transition-colors ${
                 solid
                   ? "border-[#183D2B]/25 hover:bg-[#183D2B]/5"
                   : "border-white/30 hover:bg-white/10"
@@ -135,11 +135,11 @@ export default function Navbar() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", damping: 28, stiffness: 260 }}
-              className="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-[#183D2B] text-[#F6F3EA] p-8 md:p-10 flex flex-col justify-between shadow-2xl overflow-y-auto"
+              className="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-[#183D2B] text-[#F6F3EA] p-6 sm:p-8 md:p-10 pb-[max(1.5rem,env(safe-area-inset-bottom))] flex flex-col justify-between shadow-2xl overflow-y-auto"
             >
-              <div className="flex items-center justify-between border-b border-[#A8B89A]/20 pb-5">
+              <div className="flex items-center justify-between border-b border-[#A8B89A]/20 pb-4 sm:pb-5">
                 <div>
-                  <p className="font-serif text-2xl">{PROPERTY.name}</p>
+                  <p className="font-serif text-xl sm:text-2xl">{PROPERTY.name}</p>
                   <p className="text-[10px] tracking-[0.24em] uppercase text-[#A8B89A]">
                     {PROPERTY.location}
                   </p>
@@ -148,26 +148,26 @@ export default function Navbar() {
                   type="button"
                   aria-label="Close Menu"
                   onClick={() => setDrawerOpen(false)}
-                  className="p-2.5 rounded-lg border border-[#A8B89A]/30 hover:bg-[#244B35] cursor-pointer"
+                  className="min-h-[44px] min-w-[44px] flex items-center justify-center p-2.5 rounded-lg border border-[#A8B89A]/30 hover:bg-[#244B35] cursor-pointer"
                 >
                   <X className="w-5 h-5" />
                 </button>
               </div>
 
-              <nav className="my-8 flex flex-col gap-2">
+              <nav className="my-5 sm:my-8 flex flex-col gap-1 sm:gap-2">
                 {NAV_ITEMS.map((item) => (
                   <Link
                     key={item.to}
                     to={item.to}
-                    className={`group flex items-center justify-between py-3.5 border-b border-[#A8B89A]/15 transition-colors ${
+                    className={`group flex items-center justify-between py-3 sm:py-3.5 border-b border-[#A8B89A]/15 transition-colors ${
                       pathname === item.to ? "text-[#D8C9AD]" : "hover:text-[#D8C9AD]"
                     }`}
                   >
-                    <div className="flex items-baseline gap-4">
+                    <div className="flex items-baseline gap-3.5 sm:gap-4">
                       <span className="text-xs font-mono text-[#A8B89A]">
                         {item.num}
                       </span>
-                      <span className="font-serif text-2xl md:text-3xl">
+                      <span className="font-serif text-xl sm:text-2xl md:text-3xl">
                         {item.label}
                       </span>
                     </div>
